@@ -9,6 +9,7 @@ description: Research, plan, write and QA SEO/AEO/GEO articles with keyword fami
 Writing or improving any article/blog/guide/tool page that should rank in Google and be cited by AI answer engines.
 
 ## Workflow (never skip steps)
+0. **Settings** — read `docs/complete-article-rules-and-settings.md` first: user value, required contents, top-article criteria, SEO/AEO/GEO, E-E-A-T, strict loop, final report.
 1. **Research** — SERP top 10: intent, format, entities, questions, gaps. Competitor decomposition per `docs/ghulam-ali-channel-synthesis.md`; headings noted, never copied.
 2. **Keyword family** — see `docs/keyword-family-method.md`; assign each family keyword to H2/H3/FAQ/separate URL by intent.
 3. **Brief** — fill `templates/article-brief.md`.

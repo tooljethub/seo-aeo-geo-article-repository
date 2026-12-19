@@ -10,7 +10,7 @@ An installable skill + prompt pack that helps any AI agent (Muse, GPT, Gemini, C
 
 ## Status
 - v0.2, built from ToolJet Hub locked rules (200 tools live, audited 2026-12) + Ghulam Ali channel synthesis in own words: `docs/ghulam-ali-channel-synthesis.md` (GEO/AEO 4 layers, answer-first 40–60 words, semantic chunks, competitor decomposition, cluster assignment, prompt share-of-voice). No copied transcripts.
-- Methods: [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md) · [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md) · [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md) · [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md) · [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md) · [article roles — strict](docs/article-roles-strict.md) · [write → test → fix → human check → deliver loop](docs/article-write-test-fix-deliver-loop.md) — legitimate earned links only, never paid/spam.
+- Methods: [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md) · [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md) · [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md) · [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md) · [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md) · [complete article rules and settings](docs/complete-article-rules-and-settings.md) · [article roles — strict](docs/article-roles-strict.md) · [write → test → fix → human check → deliver loop](docs/article-write-test-fix-deliver-loop.md) — legitimate earned links only, never paid/spam.
 
 ## How to use
 1. Give the agent `SKILL.md` (or install as a skill).
