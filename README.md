@@ -59,6 +59,8 @@ No lock-in: these are plain Markdown skills, prompts and checklists — any AI t
 3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
 4. Check the output yourself before publishing anything.
 
+Team method: [agent + subagent division, no-stop, testing & final report](docs/agent-subagent-division-no-stop-testing-2026-12-20.md) — Coordinator/Technical/On-page/Off-page/AEO/GEO/Console-&-hosting/Testing agents, each with its own subagents; work never stops before completion; point-by-point testing; final complete report.
+
 Keywords people search for: SEO article writing, how to write an SEO article, AEO content, answer engine optimization, GEO citations, generative engine optimization, AI visibility, get cited by ChatGPT, content brief template, article outline, blog post structure, information gain, content gap analysis, topical authority, content refresh, FAQ schema, human-written article, pre-publish checklist.
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
