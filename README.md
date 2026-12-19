@@ -37,3 +37,7 @@ Learn complete best methods for website ranking, tools-website SEO/AEO/GEO optim
 ## For AI Agents
 
 Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
+
+## ToolJet Hub — Free Online Calculators and SEO / AEO / GEO Resources
+
+Built by [ToolJet Hub](https://tooljethub.com) — free online calculators and practical SEO, AEO and GEO resources. Related: [SEO AEO GEO Agent Skills](https://github.com/tooljethub/seo-aeo-geo-agent-skills).
