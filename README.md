@@ -9,8 +9,8 @@ An installable skill + prompt pack that helps any AI agent (Muse, GPT, Gemini, C
 > Honest promise: this system improves the *quality signals* search and AI engines reward. It does **not** guarantee ranking, traffic, or income. Ranking also depends on domain authority, competition, indexing, and time.
 
 ## Status
-- v0.2, built from ToolJet Hub locked rules (200 tools live, audited 2026-12) + Ghulam Ali channel synthesis in own words: `docs/ghulam-ali-channel-synthesis.md` (GEO/AEO 4 layers, answer-first 40–60 words, semantic chunks, competitor decomposition, cluster assignment, prompt share-of-voice). No copied transcripts.
-- Methods: [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md) · [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md) · [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md) · [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md) · [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md) · [complete article rules and settings](docs/complete-article-rules-and-settings.md) · [article roles — strict](docs/article-roles-strict.md) · [write → test → fix → human check → deliver loop](docs/article-write-test-fix-deliver-loop.md) — legitimate earned links only, never paid/spam.
+- v0.2, built from ToolJet Hub locked rules (200+ tools live, audited 2026-12) + Ghulam Ali channel synthesis in own words: `docs/ghulam-ali-channel-synthesis.md` (GEO/AEO 4 layers, answer-first 40–60 words, semantic chunks, competitor decomposition, cluster assignment, prompt share-of-voice). No copied transcripts.
+- Methods: [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md) · [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md) · [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md) · [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md) · [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md) · [complete article rules and settings](docs/complete-article-rules-and-settings.md) · [article roles — strict](docs/article-roles-strict.md) · [write → test → fix → human check → deliver loop](docs/article-write-test-fix-deliver-loop.md) · [article 36 tricks, keywords & complete-structure rule](docs/article-36-tricks-keywords-complete-structure-2026-12-20.md) — legitimate earned links only, never paid/spam.
 
 ## How to use
 1. Give the agent `SKILL.md` (or install as a skill).
@@ -59,11 +59,11 @@ No lock-in: these are plain Markdown skills, prompts and checklists — any AI t
 3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
 4. Check the output yourself before publishing anything.
 
-Keywords people search for: SEO article writing, AEO content, GEO citations, AI blog writing, content brief, FAQ schema.
+Keywords people search for: SEO article writing, how to write an SEO article, AEO content, answer engine optimization, GEO citations, generative engine optimization, AI visibility, get cited by ChatGPT, content brief template, article outline, blog post structure, information gain, content gap analysis, topical authority, content refresh, FAQ schema, human-written article, pre-publish checklist.
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
 
 ## ToolJet Hub — Free Online Calculators and SEO / AEO / GEO Resources
 Live proof site: [ToolJet Hub](https://tooljethub.com) · Sister repo: seo-aeo-geo-agent-skills.
