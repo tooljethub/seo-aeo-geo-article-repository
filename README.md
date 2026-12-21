@@ -19,6 +19,19 @@ An installable skill + prompt pack that helps any AI agent (Muse, GPT, Gemini, C
 4. Pass `checklists/qa-checklist.md` before publishing.
 5. Never deliver a first draft: write → test → fix every deficiency → final human-written check → deliver the informational article with a missing/fixed/partial report (`docs/article-write-test-fix-deliver-loop.md`).
 
+## All guides
+
+- [Article structure (SEO + AEO + GEO)](docs/article-structure.md)
+- [Keyword family method](docs/keyword-family-method.md)
+- [Human writing rules (anti-robotic)](docs/human-writing-rules.md)
+- [Schema + internal linking](docs/schema-internal-linking.md)
+- [GSC long-tail regex strict rule](docs/gsc-long-tail-regex-strict-rule.md)
+- [GSC filters, competitor gap & easy-rank strict rule](docs/gsc-filters-competitor-gap-strict-rule.md)
+- [Google update & spam policies strict rule](docs/google-update-spam-policies-strict-rule.md)
+- [Compatibility, discoverability & growth playbook](docs/compatibility-and-growth.md)
+- [Competitor inspiration: MagicAI SEO + PDF SEO Tools](docs/competitor-inspiration-magicaiseo-pdfseotools.md)
+- Special prompt: [RankBlueprint Pro](prompts/rankblueprint-pro.md)
+
 ## Core rules (non-negotiable)
 1. One primary keyword = one page. No cannibalization.
 2. Never invent numbers, rates, volumes, or benchmarks. Source or label as example.
@@ -70,4 +83,4 @@ Testing loop: [nonstop work, testing loop & user-language reporting](docs/nonsto
 Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
 
 ## ToolJet Hub — Free Online Calculators and SEO / AEO / GEO Resources
-Live proof site: [ToolJet Hub](https://tooljethub.com) · Sister repo: seo-aeo-geo-agent-skills.
+Live proof site: [ToolJet Hub](https://tooljethub.com) · Sister repo: [seo-aeo-geo-agent-skills](https://github.com/tooljethub/seo-aeo-geo-agent-skills).
