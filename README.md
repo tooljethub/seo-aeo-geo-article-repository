@@ -41,6 +41,15 @@ An installable skill + prompt pack that helps any AI agent (Muse, GPT, Gemini, C
 6. Schema matches visible content exactly (FAQ schema = visible FAQs).
 7. Verify live after publish: title, meta, canonical, sitemap, llms.txt, OG tags.
 
+## Agent power routing
+
+Plan before code, run only the role the task needs, verify before shipping:
+see [docs/agent-power-routing.md](docs/agent-power-routing.md) for the phase
+loop (Discuss → Plan → Execute → Verify → Ship), role table, full-power
+option menu, review gate, selective skill rule and honest AI platform
+compatibility (Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex,
+GitHub Copilot, Windsurf). Machine-readable summary: [llms.txt](llms.txt).
+
 ## License
 Own authored material. MIT for code/templates unless stated otherwise.
 
