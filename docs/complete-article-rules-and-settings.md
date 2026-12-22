@@ -124,3 +124,20 @@ Report in plain language: article URL, primary keyword, what was written, test
 results (PASS/PARTIAL/MISSING-BAD counts with the partial items named), fixes
 applied and re-verified live, indexing requested or queued, and what remains.
 Separate clearly: done and verified / done but unverified / still owed.
+
+## 10. Interactive and chart content (static fallback first)
+- Every chart, calculator embed, or animated element must ship with a static
+  fallback that carries the same information without JavaScript: a data table
+  with the plotted values, a caption stating what the chart shows and its
+  source/date, and alt text that states the takeaway, not "chart image".
+  Search and AI answer engines read the table and caption; the animation is
+  decoration for humans, never the only copy of the data.
+- Numbers in the chart, the table, the caption, and the article text must
+  agree exactly. If one changes, all change in the same edit.
+- Animation must not hurt Core Web Vitals: reserve the element's final size
+  before it loads (no layout shift / CLS), never make the animated element
+  the largest contentful paint (LCP) candidate, load animation code after
+  the article text, and respect `prefers-reduced-motion`.
+- If the interactive element cannot meet the fallback + table + caption rule,
+  publish the static table and caption alone. A readable table beats a
+  broken or invisible widget.
